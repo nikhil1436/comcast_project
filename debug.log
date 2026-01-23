@@ -1,0 +1,156 @@
+INFO 2026-01-21 13:53:57,878 autoreload 15120 12172 Watching for file changes with StatReloader
+INFO 2026-01-21 13:54:51,627 autoreload 15120 12172 C:\Users\jayak\projects\comcast_project\comcast_project\settings.py changed, reloading.
+INFO 2026-01-21 13:54:52,328 autoreload 19064 25516 Watching for file changes with StatReloader
+INFO 2026-01-21 13:55:14,892 autoreload 29876 17444 Watching for file changes with StatReloader
+INFO 2026-01-21 13:57:18,460 autoreload 1240 24920 Watching for file changes with StatReloader
+INFO 2026-01-21 14:10:41,868 autoreload 11620 12236 Watching for file changes with StatReloader
+INFO 2026-01-21 14:19:06,207 autoreload 27016 30512 Watching for file changes with StatReloader
+INFO 2026-01-21 14:19:31,348 autoreload 27016 30512 C:\Users\jayak\projects\comcast_project\comcast_project\settings.py changed, reloading.
+INFO 2026-01-21 14:19:32,828 autoreload 12528 21484 Watching for file changes with StatReloader
+INFO 2026-01-21 14:19:46,494 autoreload 12528 21484 C:\Users\jayak\projects\comcast_project\comcast_project\settings.py changed, reloading.
+INFO 2026-01-21 14:19:47,341 autoreload 25876 22216 Watching for file changes with StatReloader
+INFO 2026-01-21 14:19:53,715 autoreload 25876 22216 C:\Users\jayak\projects\comcast_project\comcast_project\settings.py changed, reloading.
+INFO 2026-01-21 14:19:54,608 autoreload 2344 20468 Watching for file changes with StatReloader
+INFO 2026-01-21 14:40:02,077 autoreload 4440 29884 Watching for file changes with StatReloader
+INFO 2026-01-21 14:56:40,623 autoreload 9536 28504 Watching for file changes with StatReloader
+INFO 2026-01-21 15:01:06,580 autoreload 24748 23884 Watching for file changes with StatReloader
+INFO 2026-01-21 17:02:31,398 autoreload 19120 15484 Watching for file changes with StatReloader
+ERROR 2026-01-21 17:05:57,294 log 19120 23800 Internal Server Error: /admin
+Traceback (most recent call last):
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+ERROR 2026-01-21 17:05:57,880 log 19120 23800 Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\urls\base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'djdt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\middleware.py", line 151, in __call__
+    return self._postprocess(request, response, toolbar)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\middleware.py", line 195, in _postprocess
+    rendered = toolbar.render_toolbar()
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\debug_toolbar\toolbar.py", line 103, in render_toolbar
+    return render_to_string("debug_toolbar/base.html", context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jayak\Envs\test\Lib\site-packages\django\urls\base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'djdt' is not a registered namespace
+INFO 2026-01-21 17:18:33,574 autoreload 19120 15484 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:34,624 autoreload 10996 12444 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:36,005 autoreload 10996 12444 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:36,655 autoreload 21644 8700 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:37,940 autoreload 21644 8700 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:38,618 autoreload 23992 14616 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:44,999 autoreload 23992 14616 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:45,722 autoreload 3740 21124 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:48,221 autoreload 3740 21124 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:49,046 autoreload 28236 27112 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:51,395 autoreload 28236 27112 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:52,046 autoreload 19088 17988 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:54,346 autoreload 19088 17988 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:54,938 autoreload 21256 24968 Watching for file changes with StatReloader
+INFO 2026-01-21 17:18:58,235 autoreload 21256 24968 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:18:58,842 autoreload 21148 21140 Watching for file changes with StatReloader
+INFO 2026-01-21 17:19:12,412 autoreload 21148 21140 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:19:13,004 autoreload 23556 21500 Watching for file changes with StatReloader
+INFO 2026-01-21 17:19:34,612 autoreload 23556 21500 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:19:35,221 autoreload 18060 2132 Watching for file changes with StatReloader
+INFO 2026-01-21 17:19:36,387 autoreload 18060 2132 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:19:37,005 autoreload 30512 23740 Watching for file changes with StatReloader
+INFO 2026-01-21 17:19:43,323 autoreload 30512 23740 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:19:44,036 autoreload 3888 8324 Watching for file changes with StatReloader
+INFO 2026-01-21 17:19:46,309 autoreload 3888 8324 C:\Users\jayak\projects\comcast_project\comcast_project\urls.py changed, reloading.
+INFO 2026-01-21 17:19:46,874 autoreload 12340 17144 Watching for file changes with StatReloader
+WARNING 2026-01-21 17:20:06,687 log 12340 12412 Not Found: /favicon.ico
+INFO 2026-01-22 00:21:02,498 autoreload 24352 7944 Watching for file changes with StatReloader
+WARNING 2026-01-22 00:21:27,255 log 24352 21664 Not Found: /favicon.ico
